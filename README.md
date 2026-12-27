@@ -19,7 +19,3 @@ and travels through portal pairs. When you make a git commit it spawns a new por
 
 Screenshots from a virtual display are in `screenshots/`.
 
-## Ideas to monetize
-- Free on GitHub, with GitHub Sponsors / tip link.
-- Paid skin packs, such as sprites and portal themes ($3).
-- Windows/macOS ports, since window enumeration and shaping are the only platform-specific code.
